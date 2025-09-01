@@ -1,0 +1,27 @@
+---
+title: "README"
+output: html_document
+---
+
+# SpatczidwPackage
+
+**SpatczidwPackage** is an R package for generating **spatial zero-inflated discrete Weibull survival data**.  
+It allows researchers to simulate right-censored survival data with spatial correlation and covariates for both count and zero-inflation components.
+
+---
+
+## Features
+
+- Generate spatially correlated survival data with zero inflation.  
+- Supports right-censored observations.  
+- Handles multiple layers (spatial units) with customizable adjacency matrices.  
+- Provides spatial effects using covariance structures.  
+
+---
+
+## Dependencies
+
+The package requires the following R packages:
+
+```r
+install.packages(c("MASS", "tmvtnorm", "MASS", "matrixcalc", "MASS"))

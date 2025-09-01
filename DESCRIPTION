@@ -1,0 +1,12 @@
+Package: SpatczidwPackage
+Type: Package
+Title: Generate Spatial Zero-Inflated Discrete weibull Survival Data
+Version: 0.1.0
+Author: Sepideh Asadi <s.asadimit48@gmail.com>
+Maintainer: Sepideh Asadi <s.asadimit48@gmail.com>
+Description: This package generates spatial zero-inflated discrete and right-censored survival data from Discrete Weibull distribution 
+License: GPL-3
+Depends: R (>= 3.5.0)
+Imports:
+ Matrix, tmvtnorm
+RoxygenNote: 7.3.2
